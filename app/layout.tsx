@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import DemonstrationNotice from "./components/DemonstrationNotice";
 import "./globals.css";
 
 const editorsNote = localFont({
@@ -56,6 +57,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     >
       <body>
         {children}
+        <DemonstrationNotice />
         <SpeedInsights />
       </body>
     </html>

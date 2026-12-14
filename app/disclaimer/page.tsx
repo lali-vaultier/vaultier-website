@@ -35,6 +35,13 @@ export default function DisclaimerPage() {
             <p>If you do not agree with these provisions, you should discontinue your use of the Website.</p>
           </section>
 
+          <section className="legal-policy-section" id="demonstration-content" aria-labelledby="disclaimer-demonstration-content">
+            <h2 id="disclaimer-demonstration-content"><span>1A.</span> Demonstration Content and Non-Endorsement</h2>
+            <p><strong>Illustrative collection. All ownership details, valuations, specialist reports and collection histories are fictional and provided for demonstration purposes only.</strong></p>
+            <p>The names of makers, products and models may be used only to demonstrate how collection records could be organised. Their appearance does not state or imply ownership, authentication, appraisal, sponsorship, affiliation or endorsement by any referenced person, maker or rights holder.</p>
+            <p>Fictional specialist and insurer names in the demonstration are not real appointments or recommendations. Demonstration documents must not be relied upon as evidence of title, provenance, authenticity, condition, value, insurance cover or professional advice.</p>
+          </section>
+
           <section className="legal-policy-section" aria-labelledby="disclaimer-informational-purposes">
             <h2 id="disclaimer-informational-purposes"><span>2.</span> Informational Purposes Only</h2>
             <p>The information presented on this Website is provided for general informational purposes and to introduce Vaultier&apos;s services, capabilities and approach to private collection management.</p>

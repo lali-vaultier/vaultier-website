@@ -1,0 +1,333 @@
+{
+  "fictional": true,
+  "collection": "The Ashcombe Collection",
+  "owner": "Eleanor Ashcombe",
+  "currency": "GBP",
+  "collection_count": 184,
+  "collection_value": 68450000,
+  "as_of": "2026-12-14",
+  "values_hidden_by_default": true,
+  "guild": [
+    {
+      "name": "Auvrenne Fine Jewellery Advisory",
+      "fictional": true
+    },
+    {
+      "name": "Veylancourt Fine Art Advisory",
+      "fictional": true
+    },
+    {
+      "name": "Atelier Orelvane",
+      "fictional": true
+    },
+    {
+      "name": "Maison Cévrelle",
+      "fictional": true
+    },
+    {
+      "name": "Astrevohn Independent Horology",
+      "fictional": true
+    },
+    {
+      "name": "Caldervane Private Asset Insurance",
+      "fictional": true
+    },
+    {
+      "name": "Ardenvoss Specialist Asset Logistics",
+      "fictional": true
+    }
+  ],
+  "assets": [
+    {
+      "id": "J01",
+      "category": "jewellery",
+      "name": "Panthère de Cartier bracelet",
+      "description": "18 ct yellow gold; diamond-set example",
+      "acquisition_date": "2022-05-18",
+      "valuation_date": "2026-06-12",
+      "owner": "Eleanor Ashcombe",
+      "location": "Ashcombe House",
+      "document_count": 6,
+      "documents": [
+        {
+          "title": "Acquisition record",
+          "issuer": "Ashcombe Collection Archive",
+          "date": "2022-05-18",
+          "reference": "DEMO-J01-01",
+          "path": "guild/jewellery/acquisition-record.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Valuation report",
+          "issuer": "Auvrenne Fine Jewellery Advisory",
+          "date": "2026-06-12",
+          "reference": "DEMO-J01-02",
+          "path": "guild/jewellery/valuation-report.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Insurance schedule",
+          "issuer": "Caldervane Private Asset Insurance",
+          "date": "2026-07-01",
+          "reference": "DEMO-J01-03",
+          "path": "guild/jewellery/insurance-schedule.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Condition report",
+          "issuer": "Auvrenne Fine Jewellery Advisory",
+          "date": "2026-06-10",
+          "reference": "DEMO-J01-04",
+          "path": "guild/jewellery/condition-report.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Gemstone assessment",
+          "issuer": "Auvrenne Fine Jewellery Advisory",
+          "date": "2026-06-10",
+          "reference": "DEMO-J01-05",
+          "path": "guild/jewellery/gemstone-assessment.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Maintenance report",
+          "issuer": "Auvrenne Fine Jewellery Advisory",
+          "date": "2026-08-15",
+          "reference": "DEMO-J01-06",
+          "path": "guild/jewellery/maintenance-report.pdf",
+          "fictional": true
+        }
+      ],
+      "value": 85000,
+      "acquisition_value": 54000,
+      "currency": "GBP",
+      "condition": "Good (illustrative)",
+      "insurance_start": "2026-07-01",
+      "insurance_end": "2027-06-30",
+      "insured_value": 85000,
+      "record_path": "vault/jewellery-record.pdf",
+      "fictional": true
+    },
+    {
+      "id": "A01",
+      "category": "art",
+      "name": "Claude Monet - Landscape",
+      "description": "Illustrative oil on canvas; no specific catalogue attribution asserted",
+      "acquisition_date": "2018-09-12",
+      "valuation_date": "2026-06-12",
+      "owner": "Eleanor Ashcombe",
+      "location": "Ashcombe House",
+      "document_count": 7,
+      "documents": [
+        {
+          "title": "Acquisition record",
+          "issuer": "Ashcombe Collection Archive",
+          "date": "2018-09-12",
+          "reference": "DEMO-A01-01",
+          "path": "guild/art/acquisition-record.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Valuation report",
+          "issuer": "Veylancourt Fine Art Advisory",
+          "date": "2026-06-12",
+          "reference": "DEMO-A01-02",
+          "path": "guild/art/valuation-report.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Insurance schedule",
+          "issuer": "Caldervane Private Asset Insurance",
+          "date": "2026-07-01",
+          "reference": "DEMO-A01-03",
+          "path": "guild/art/insurance-schedule.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Condition report",
+          "issuer": "Atelier Orelvane",
+          "date": "2026-06-10",
+          "reference": "DEMO-A01-04",
+          "path": "guild/art/condition-report.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Provenance report",
+          "issuer": "Veylancourt Fine Art Advisory",
+          "date": "2026-06-10",
+          "reference": "DEMO-A01-05",
+          "path": "guild/art/provenance-report.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Conservation report",
+          "issuer": "Atelier Orelvane",
+          "date": "2026-08-15",
+          "reference": "DEMO-A01-06",
+          "path": "guild/art/conservation-report.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Transport report",
+          "issuer": "Ardenvoss Specialist Asset Logistics",
+          "date": "2026-09-02",
+          "reference": "DEMO-A01-07",
+          "path": "guild/art/transport-report.pdf",
+          "fictional": true
+        }
+      ],
+      "value": 4850000,
+      "acquisition_value": 3200000,
+      "currency": "GBP",
+      "condition": "Good (illustrative)",
+      "insurance_start": "2026-07-01",
+      "insurance_end": "2027-06-30",
+      "insured_value": 4850000,
+      "record_path": "vault/art-record.pdf",
+      "fictional": true
+    },
+    {
+      "id": "H01",
+      "category": "handbag",
+      "name": "Hermès Kelly 25",
+      "description": "Exotic leather example; species and hardware not verified",
+      "acquisition_date": "2023-04-21",
+      "valuation_date": "2026-06-12",
+      "owner": "Eleanor Ashcombe",
+      "location": "Ashcombe House",
+      "document_count": 6,
+      "documents": [
+        {
+          "title": "Acquisition record",
+          "issuer": "Ashcombe Collection Archive",
+          "date": "2023-04-21",
+          "reference": "DEMO-H01-01",
+          "path": "guild/handbag/acquisition-record.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Valuation report",
+          "issuer": "Maison Cévrelle",
+          "date": "2026-06-12",
+          "reference": "DEMO-H01-02",
+          "path": "guild/handbag/valuation-report.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Insurance schedule",
+          "issuer": "Caldervane Private Asset Insurance",
+          "date": "2026-07-01",
+          "reference": "DEMO-H01-03",
+          "path": "guild/handbag/insurance-schedule.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Condition report",
+          "issuer": "Maison Cévrelle",
+          "date": "2026-06-10",
+          "reference": "DEMO-H01-04",
+          "path": "guild/handbag/condition-report.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Material assessment",
+          "issuer": "Maison Cévrelle",
+          "date": "2026-06-10",
+          "reference": "DEMO-H01-05",
+          "path": "guild/handbag/material-assessment.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Restoration report",
+          "issuer": "Maison Cévrelle",
+          "date": "2026-08-15",
+          "reference": "DEMO-H01-06",
+          "path": "guild/handbag/restoration-report.pdf",
+          "fictional": true
+        }
+      ],
+      "value": 65000,
+      "acquisition_value": 32000,
+      "currency": "GBP",
+      "condition": "Good (illustrative)",
+      "insurance_start": "2026-07-01",
+      "insurance_end": "2027-06-30",
+      "insured_value": 65000,
+      "record_path": "vault/handbag-record.pdf",
+      "fictional": true
+    },
+    {
+      "id": "W01",
+      "category": "watch",
+      "name": "Patek Philippe Nautilus 5711",
+      "description": "Stainless steel example; automatic movement",
+      "acquisition_date": "2019-06-14",
+      "valuation_date": "2026-06-12",
+      "owner": "Eleanor Ashcombe",
+      "location": "Ashcombe House",
+      "document_count": 6,
+      "documents": [
+        {
+          "title": "Acquisition record",
+          "issuer": "Ashcombe Collection Archive",
+          "date": "2019-06-14",
+          "reference": "DEMO-W01-01",
+          "path": "guild/watch/acquisition-record.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Valuation report",
+          "issuer": "Astrevohn Independent Horology",
+          "date": "2026-06-12",
+          "reference": "DEMO-W01-02",
+          "path": "guild/watch/valuation-report.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Insurance schedule",
+          "issuer": "Caldervane Private Asset Insurance",
+          "date": "2026-07-01",
+          "reference": "DEMO-W01-03",
+          "path": "guild/watch/insurance-schedule.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Condition report",
+          "issuer": "Astrevohn Independent Horology",
+          "date": "2026-06-10",
+          "reference": "DEMO-W01-04",
+          "path": "guild/watch/condition-report.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Mechanical assessment",
+          "issuer": "Astrevohn Independent Horology",
+          "date": "2026-06-10",
+          "reference": "DEMO-W01-05",
+          "path": "guild/watch/mechanical-assessment.pdf",
+          "fictional": true
+        },
+        {
+          "title": "Service report",
+          "issuer": "Astrevohn Independent Horology",
+          "date": "2026-08-15",
+          "reference": "DEMO-W01-06",
+          "path": "guild/watch/service-report.pdf",
+          "fictional": true
+        }
+      ],
+      "value": 125000,
+      "acquisition_value": 65000,
+      "currency": "GBP",
+      "condition": "Good (illustrative)",
+      "insurance_start": "2026-07-01",
+      "insurance_end": "2027-06-30",
+      "insured_value": 125000,
+      "record_path": "vault/watch-record.pdf",
+      "fictional": true
+    }
+  ],
+  "featured_value": 5125000,
+  "remaining_count": 180,
+  "remaining_value": 63325000
+}
